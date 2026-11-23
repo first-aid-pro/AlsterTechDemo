@@ -22,6 +22,7 @@
             </li>
             <li class="nav-item"><a href="shop.html">Shop</a></li>
             <li class="nav-item"><a href="wissenToGo.html" aria-current="page">Wissen</a></li>
+            <li class="nav-item"><a href="physikspiel.html">Spiel</a></li>
             <li class="nav-item">
                 <a href="contact.html">Kontakt</a>
                 <ul class="dropdown">
@@ -32,75 +33,105 @@
         </ul>
     </nav>
 
-    <main class="container site-main knowledge-page">
-        <header class="site-page-header knowledge-header">
-            <p class="home-eyebrow"><span></span> Wissen To Go</p>
-            <h1>Physik &amp; Mathematik zum Weitergeben.</h1>
-            <p>Kleine Fakten mit großem Aha-Effekt – perfekt für die nächste Runde, den Unterricht oder das nächste Gespräch.</p>
-        </header>
+    <main class="site-main knowledge-page">
+        <section class="knowledge-hero" aria-labelledby="knowledge-title">
+            <div class="knowledge-hero-copy">
+                <p class="home-eyebrow"><span></span> Wissen To Go</p>
+                <h1 id="knowledge-title">Große Ideen.<br><em>Kleine Aha-Momente.</em></h1>
+                <p>Spannende Fakten aus Physik, Mathematik und dem Universum – kurz erklärt und leicht weiterzuerzählen.</p>
+                <a class="knowledge-cta" href="#wissen">Fakten entdecken <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="knowledge-orbit" aria-label="Dekorative Darstellung eines Planeten">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit-planet">π</div>
+                <span class="orbit-star star-one">✦</span>
+                <span class="orbit-star star-two">✦</span>
+                <span class="orbit-star star-three">·</span>
+                <p>NEUGIER<br>BEWEGT</p>
+            </div>
+        </section>
 
-        <div class="knowledge-filter" aria-label="Wissensbereiche">
-            <a class="active" href="#alle">Alle</a>
-            <a href="#physik">Physik</a>
-            <a href="#mathematik">Mathematik</a>
-            <a href="#raum">Universum</a>
-        </div>
+        <section class="knowledge-intro" aria-label="Wissensübersicht">
+            <div>
+                <span class="knowledge-kicker">Deine Mini-Bibliothek</span>
+                <h2>Was möchtest du heute wissen?</h2>
+            </div>
+            <div class="knowledge-stats" aria-label="Anzahl der Fakten">
+                <div><strong>08</strong><span>Fakten</span></div>
+                <div><strong>03</strong><span>Themen</span></div>
+            </div>
+        </section>
 
-        <section id="alle" class="knowledge-grid" aria-label="Wissensfakten">
-            <article class="fact-card fact-card-featured" data-category="raum">
-                <div class="fact-meta"><span>Universum</span><b>01</b></div>
-                <p class="fact-headline">Das Sonnenlicht, das du gerade siehst, ist bereits über 8 Minuten alt.</p>
-                <p>Die Sonne steht durchschnittlich etwa 149 Millionen Kilometer von der Erde entfernt. Licht benötigt für diese Strecke rund 8 Minuten und 20 Sekunden.</p>
-            </article>
+        <section id="wissen" class="knowledge-content" aria-labelledby="facts-title">
+            <div class="knowledge-toolbar">
+                <div>
+                    <span class="knowledge-kicker">Stöbern &amp; staunen</span>
+                    <h2 id="facts-title">Ein Fakt für jede Neugier.</h2>
+                </div>
+                <button class="knowledge-random" type="button" id="random-fact">Überrasche mich <span aria-hidden="true">↗</span></button>
+            </div>
 
-            <article class="fact-card" data-category="mathematik">
-                <div class="fact-meta"><span>Mathematik</span><b>02</b></div>
-                <p class="fact-headline">0,999… ist genau gleich 1.</p>
-                <p>Die Zahl mit unendlich vielen Neunen hat keinen „kleinen Rest“ bis zur 1. Mathematisch sind beide Schreibweisen zwei Darstellungen derselben Zahl.</p>
-                <div class="fact-formula">0,999… = 1</div>
-            </article>
+            <div class="knowledge-filter" role="group" aria-label="Wissensbereiche">
+                <button class="active" type="button" data-filter="alle" aria-pressed="true">Alle <span>08</span></button>
+                <button type="button" data-filter="physik" aria-pressed="false">Physik <span>03</span></button>
+                <button type="button" data-filter="mathematik" aria-pressed="false">Mathematik <span>03</span></button>
+                <button type="button" data-filter="raum" aria-pressed="false">Universum <span>02</span></button>
+            </div>
 
-            <article class="fact-card" data-category="physik">
-                <div class="fact-meta"><span>Physik</span><b>03</b></div>
-                <p class="fact-headline">Im freien Fall spüren Astronauten scheinbare Schwerelosigkeit.</p>
-                <p>Sie schweben nicht, weil keine Schwerkraft wirkt. Die Raumstation und die Astronauten fallen gemeinsam um die Erde – sie werden dauerhaft seitlich weiterbewegt.</p>
-            </article>
-
-            <article class="fact-card" data-category="mathematik">
-                <div class="fact-meta"><span>Mathematik</span><b>04</b></div>
-                <p class="fact-headline">Eine Million Sekunden sind rund 11½ Tage.</p>
-                <p>Eine Milliarde Sekunden sind dagegen ungefähr 31 Jahre. Das zeigt drastisch, wie schnell Zahlen der Größe nach wachsen.</p>
-            </article>
-
-            <article class="fact-card fact-card-dark" data-category="physik">
-                <div class="fact-meta"><span>Physik</span><b>05</b></div>
-                <p class="fact-headline">Nichts mit Masse kann im Vakuum Lichtgeschwindigkeit erreichen.</p>
-                <p>Licht legt im Vakuum rund 299.792 Kilometer pro Sekunde zurück. Je näher sich ein Objekt dieser Grenze annähert, desto mehr Energie wird für eine weitere Beschleunigung benötigt.</p>
-                <div class="fact-formula">c ≈ 299.792 km/s</div>
-            </article>
-
-            <article class="fact-card" data-category="raum">
-                <div class="fact-meta"><span>Universum</span><b>06</b></div>
-                <p class="fact-headline">Ein Lichtjahr ist eine Strecke – keine Zeitangabe.</p>
-                <p>Ein Lichtjahr beschreibt die Entfernung, die Licht in einem Jahr zurücklegt: ungefähr 9,46 Billionen Kilometer.</p>
-            </article>
-
-            <article class="fact-card" data-category="mathematik">
-                <div class="fact-meta"><span>Mathematik</span><b>07</b></div>
-                <p class="fact-headline">Ein Würfel besitzt genau 12 Kanten.</p>
-                <p>Er hat außerdem 6 quadratische Seitenflächen und 8 Eckpunkte. Die Kantenzahl kann man auch durch 6 Flächen mit jeweils 4 Seiten berechnen – jede Kante gehört zu zwei Flächen.</p>
-            </article>
-
-            <article class="fact-card" data-category="physik">
-                <div class="fact-meta"><span>Physik</span><b>08</b></div>
-                <p class="fact-headline">Ein stillstehender Gegenstand ist niemals völlig ruhig.</p>
-                <p>Auf molekularer Ebene bewegen sich Teilchen durch thermische Energie. Je höher die Temperatur, desto stärker ist diese Bewegung im Durchschnitt.</p>
-            </article>
+            <div class="knowledge-grid" aria-label="Wissensfakten">
+                <article class="fact-card fact-card-featured" data-category="raum">
+                    <div class="fact-meta"><span>Universum</span><b>01</b></div>
+                    <p class="fact-headline">Das Sonnenlicht, das du gerade siehst, ist bereits über 8 Minuten alt.</p>
+                    <p>Die Sonne steht durchschnittlich etwa 149 Millionen Kilometer von der Erde entfernt. Licht benötigt für diese Strecke rund 8 Minuten und 20 Sekunden.</p>
+                    <span class="fact-arrow" aria-hidden="true">↗</span>
+                </article>
+                <article class="fact-card" data-category="mathematik">
+                    <div class="fact-meta"><span>Mathematik</span><b>02</b></div>
+                    <p class="fact-headline">0,999… ist genau gleich 1.</p>
+                    <p>Die Zahl mit unendlich vielen Neunen hat keinen „kleinen Rest“ bis zur 1. Mathematisch sind beide Schreibweisen zwei Darstellungen derselben Zahl.</p>
+                    <div class="fact-formula">0,999… = 1</div>
+                </article>
+                <article class="fact-card" data-category="physik">
+                    <div class="fact-meta"><span>Physik</span><b>03</b></div>
+                    <p class="fact-headline">Im freien Fall spüren Astronauten scheinbare Schwerelosigkeit.</p>
+                    <p>Sie schweben nicht, weil keine Schwerkraft wirkt. Die Raumstation und die Astronauten fallen gemeinsam um die Erde.</p>
+                </article>
+                <article class="fact-card" data-category="mathematik">
+                    <div class="fact-meta"><span>Mathematik</span><b>04</b></div>
+                    <p class="fact-headline">Eine Million Sekunden sind rund 11½ Tage.</p>
+                    <p>Eine Milliarde Sekunden sind dagegen ungefähr 31 Jahre. Das zeigt, wie schnell Zahlen der Größe nach wachsen.</p>
+                </article>
+                <article class="fact-card fact-card-dark" data-category="physik">
+                    <div class="fact-meta"><span>Physik</span><b>05</b></div>
+                    <p class="fact-headline">Nichts mit Masse kann im Vakuum Lichtgeschwindigkeit erreichen.</p>
+                    <p>Licht legt im Vakuum rund 299.792 Kilometer pro Sekunde zurück. Je näher ein Objekt dieser Grenze kommt, desto mehr Energie wird benötigt.</p>
+                    <div class="fact-formula">c ≈ 299.792 km/s</div>
+                </article>
+                <article class="fact-card" data-category="raum">
+                    <div class="fact-meta"><span>Universum</span><b>06</b></div>
+                    <p class="fact-headline">Ein Lichtjahr ist eine Strecke – keine Zeitangabe.</p>
+                    <p>Ein Lichtjahr beschreibt die Entfernung, die Licht in einem Jahr zurücklegt: ungefähr 9,46 Billionen Kilometer.</p>
+                </article>
+                <article class="fact-card" data-category="mathematik">
+                    <div class="fact-meta"><span>Mathematik</span><b>07</b></div>
+                    <p class="fact-headline">Ein Würfel besitzt genau 12 Kanten.</p>
+                    <p>Er hat außerdem 6 Seitenflächen und 8 Eckpunkte. Jede Kante gehört dabei zu zwei Flächen.</p>
+                </article>
+                <article class="fact-card" data-category="physik">
+                    <div class="fact-meta"><span>Physik</span><b>08</b></div>
+                    <p class="fact-headline">Ein stillstehender Gegenstand ist niemals völlig ruhig.</p>
+                    <p>Auf molekularer Ebene bewegen sich Teilchen durch thermische Energie. Je höher die Temperatur, desto stärker diese Bewegung.</p>
+                </article>
+            </div>
         </section>
 
         <aside class="knowledge-callout">
-            <p class="home-eyebrow"><span></span> Noch etwas zum Mitnehmen</p>
-            <blockquote>„Die Neugier auf eine Erklärung ist oft der Anfang jeder Entdeckung.“</blockquote>
+            <div class="callout-mark">?</div>
+            <div>
+                <p class="home-eyebrow"><span></span> Noch etwas zum Mitnehmen</p>
+                <blockquote>„Die Neugier auf eine Erklärung ist oft der Anfang jeder Entdeckung.“</blockquote>
+            </div>
         </aside>
     </main>
 
@@ -111,32 +142,33 @@
     </footer>
 
     <script>
-        const knowledgeFilters = document.querySelectorAll(".knowledge-filter a");
-        const factCards = document.querySelectorAll(".fact-card");
+        const filterButtons = document.querySelectorAll(".knowledge-filter button");
+        const factCards = [...document.querySelectorAll(".fact-card")];
+        const randomButton = document.querySelector("#random-fact");
 
-        knowledgeFilters.forEach(filter => {
-            filter.addEventListener("click", event => {
-                event.preventDefault();
-                const category = filter.getAttribute("href").slice(1);
-
-                knowledgeFilters.forEach(item => item.classList.remove("active"));
-                filter.classList.add("active");
-
-                factCards.forEach(card => {
-                    const matches = category === "alle" || card.dataset.category === category;
-                    card.hidden = !matches;
-                    card.classList.toggle("fact-card-featured", false);
-                });
-
-                if (category === "alle") {
-                    factCards.forEach(card => {
-                        if (card.querySelector(".fact-meta b").textContent === "01") {
-                            card.classList.add("fact-card-featured");
-                        }
-                    });
-                }
+        function showCategory(category) {
+            filterButtons.forEach(button => {
+                const isActive = button.dataset.filter === category;
+                button.classList.toggle("active", isActive);
+                button.setAttribute("aria-pressed", isActive);
             });
+            factCards.forEach(card => {
+                card.hidden = category !== "alle" && card.dataset.category !== category;
+            });
+        }
+
+        filterButtons.forEach(button => {
+            button.addEventListener("click", () => showCategory(button.dataset.filter));
+        });
+
+        randomButton.addEventListener("click", () => {
+            showCategory("alle");
+            const card = factCards[Math.floor(Math.random() * factCards.length)];
+            card.scrollIntoView({ behavior: "smooth", block: "center" });
+            card.classList.remove("fact-card-highlight");
+            window.setTimeout(() => card.classList.add("fact-card-highlight"), 40);
         });
     </script>
+    <script src="js/winter-easter-egg.js"></script>
 </body>
 </html>
