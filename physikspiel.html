@@ -102,6 +102,75 @@
             <article><span>02</span><h3>Finde das Gleichgewicht</h3><p>Die Gravitation zieht die Sonde zum Planeten. Genug Seitwärtsgeschwindigkeit hält sie im freien Fall um den Planeten.</p></article>
             <article><span>03</span><h3>Schaff eine Runde</h3><p>Zu langsam? Die Sonde stürzt ab. Zu schnell? Sie fliegt davon. Eine stabile Umlaufbahn bringt den Missions-Erfolg.</p></article>
         </section>
+
+        <section class="lunar-mission" aria-labelledby="lunar-title">
+            <header class="lunar-heading">
+                <div>
+                    <p class="home-eyebrow"><span></span> MISSION 02 · LUNAR TRANSFER</p>
+                    <h2 id="lunar-title">Kurs: Mondorbit</h2>
+                    <p>Starte von der Erde, erreiche den Mond und bring die Rakete in eine stabile Umlaufbahn.</p>
+                </div>
+                <span class="lunar-badge" aria-hidden="true">02<br>MOON</span>
+            </header>
+
+            <section class="orbit-game lunar-game" aria-label="Mondmission">
+                <div class="orbit-game-top">
+                    <div>
+                        <span class="orbit-label">FLUGLEITUNG</span>
+                        <h3>Transferfenster</h3>
+                    </div>
+                    <div class="orbit-status" id="lunar-status" role="status" aria-live="polite">
+                        <span class="orbit-status-dot"></span>
+                        <span id="lunar-status-text">Rakete bereit</span>
+                    </div>
+                </div>
+
+                <div class="orbit-canvas-wrap lunar-canvas-wrap">
+                    <canvas id="lunar-canvas" aria-label="Raketenflug von der Erde zum Mond und in dessen Umlaufbahn">Dein Browser unterstützt die Canvas-Simulation nicht.</canvas>
+                    <div class="orbit-hud orbit-hud-left">
+                        <span>FLUGZEIT</span>
+                        <strong id="lunar-time">00:00</strong>
+                    </div>
+                    <div class="orbit-hud orbit-hud-right">
+                        <span>MONDORBIT</span>
+                        <strong id="lunar-orbit">0%</strong>
+                    </div>
+                    <div class="orbit-canvas-caption"><span></span> Erde · Mond · Gravitation</div>
+                </div>
+
+                <div class="orbit-controls lunar-controls">
+                    <div class="orbit-control">
+                        <div class="orbit-control-heading">
+                            <label for="lunar-speed">Startimpuls</label>
+                            <output id="lunar-speed-value" for="lunar-speed">73,0</output>
+                        </div>
+                        <input id="lunar-speed" type="range" min="55" max="95" step="0.5" value="73">
+                        <div class="orbit-scale"><span>Impuls</span><span>Geschwindigkeit</span></div>
+                    </div>
+                    <div class="orbit-control">
+                        <div class="orbit-control-heading">
+                            <label for="lunar-angle">Kurswinkel</label>
+                            <output id="lunar-angle-value" for="lunar-angle">0°</output>
+                        </div>
+                        <input id="lunar-angle" type="range" min="-16" max="16" step="0.5" value="0">
+                        <div class="orbit-scale"><span>−</span><span>+</span></div>
+                    </div>
+                    <div class="orbit-control">
+                        <div class="orbit-control-heading">
+                            <label for="lunar-brake">Bremsimpuls</label>
+                            <output id="lunar-brake-value" for="lunar-brake">10,0</output>
+                        </div>
+                        <input id="lunar-brake" type="range" min="0" max="80" step="0.5" value="10">
+                        <div class="orbit-scale"><span>0</span><span>80</span></div>
+                    </div>
+                    <div class="orbit-actions">
+                        <button class="orbit-launch" id="lunar-launch" type="button"><span aria-hidden="true">▶</span> Rakete starten</button>
+                        <button class="orbit-reset" id="lunar-reset" type="button">Zurücksetzen</button>
+                    </div>
+                </div>
+                <p class="orbit-tip lunar-objective"><strong>Missionsziel:</strong> Erreiche den Mond und bleib eine vollständige Runde in seiner Umlaufbahn.</p>
+            </section>
+        </section>
     </main>
 
     <footer class="footer home-footer">
@@ -111,6 +180,7 @@
     </footer>
 
     <script src="js/orbit-game.js"></script>
+    <script src="js/lunar-game.js"></script>
     <script src="js/winter-easter-egg.js"></script>
 </body>
 </html>

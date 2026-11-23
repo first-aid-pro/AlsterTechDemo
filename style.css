@@ -752,6 +752,19 @@ body {
 .orbit-tip { margin: 0; padding: 13px 16px; border-left: 3px solid var(--home-orange); background: #f7f8f3; color: var(--home-muted); font-size: .8rem; line-height: 1.55; }.orbit-tip strong, .orbit-tip b { color: var(--home-ink); }
 .orbit-explainer { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; padding: 0 0 36px; }
 .orbit-explainer article { padding-top: 17px; border-top: 1px solid #d3ded8; }.orbit-explainer article > span { color: var(--home-orange); font-size: .72rem; font-weight: 800; }.orbit-explainer h3 { margin: 11px 0 7px; color: var(--home-ink); font-size: 1rem; }.orbit-explainer p { margin: 0; color: var(--home-muted); font-size: .85rem; line-height: 1.7; }
+.lunar-mission { margin: 76px 0 48px; padding-top: 48px; border-top: 1px solid #dfe7e1; }
+.lunar-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.lunar-heading > div { max-width: 720px; }
+.lunar-heading h2 { margin: 0; color: var(--home-ink); font-size: clamp(2rem, 4vw, 3.2rem); letter-spacing: -.03em; }
+.lunar-heading > div > p:last-child { margin: 12px 0 0; color: var(--home-muted); line-height: 1.7; }
+.lunar-badge { display: grid; flex: 0 0 82px; width: 82px; height: 82px; place-content: center; border: 1px solid #cbd7d1; border-radius: 50%; color: var(--home-teal); font-size: .64rem; font-weight: 800; line-height: 1.6; text-align: center; letter-spacing: .12em; transform: rotate(9deg); }
+.lunar-game { margin-top: 28px; }
+.lunar-canvas-wrap { background: #050d1b; }
+#lunar-canvas { display: block; width: 100%; height: 100%; }
+.lunar-controls { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1fr) auto; }
+.lunar-objective { margin-top: 2px; }
+@media (max-width: 760px) { .lunar-controls { grid-template-columns: 1fr 1fr; }.lunar-controls .orbit-actions { grid-column: 1 / -1; flex-direction: row; }.lunar-controls .orbit-actions button { flex: 1; } }
+@media (max-width: 520px) { .lunar-mission { margin-top: 56px; padding-top: 34px; }.lunar-heading { align-items: flex-start; }.lunar-badge { flex-basis: 60px; width: 60px; height: 60px; font-size: .55rem; }.lunar-controls { grid-template-columns: 1fr; }.lunar-controls .orbit-actions { grid-column: auto; } }
 @media (max-width: 760px) { .orbit-page { padding-top: 32px; }.orbit-heading { padding-top: 10px; }.orbit-heading-stamp { flex-basis: 88px; width: 88px; height: 88px; }.orbit-heading-stamp strong { font-size: 2.2rem; }.orbit-controls { grid-template-columns: 1fr 1fr; gap: 20px; }.orbit-actions { grid-column: 1 / -1; flex-direction: row; }.orbit-actions button { flex: 1; }.orbit-explainer { gap: 18px; } }
 @media (max-width: 520px) { .home-navbar .nav-menu { flex-wrap: wrap; justify-content: center; row-gap: 2px; }.home-navbar .nav-item > a { padding: 7px 8px; font-size: .8rem; }.orbit-page { padding: 24px 18px 50px; }.orbit-heading { align-items: flex-start; }.orbit-heading-stamp { flex-basis: 64px; width: 64px; height: 64px; margin-top: 16px; }.orbit-heading-stamp strong { font-size: 1.6rem; }.orbit-heading-stamp span { font-size: .45rem; }.orbit-heading h1 { font-size: clamp(2.65rem, 13vw, 3.8rem); }.orbit-heading > div:first-child > p:last-child { font-size: .95rem; }.orbit-game { margin: 26px 0 38px; padding: 14px; }.orbit-game-top { align-items: flex-start; flex-direction: column; }.orbit-status { font-size: .73rem; }.orbit-canvas-wrap { height: 340px; min-height: 0; }.orbit-controls { grid-template-columns: 1fr; gap: 18px; }.orbit-actions { grid-column: auto; }.orbit-scale { font-size: .58rem; }.orbit-explainer { grid-template-columns: 1fr; gap: 17px; }.orbit-explainer article { display: grid; grid-template-columns: 34px 1fr; column-gap: 10px; }.orbit-explainer article > span { grid-row: span 2; }.orbit-explainer h3 { margin: 0 0 5px; }.orbit-explainer p { grid-column: 2; } }
 @media (prefers-reduced-motion: reduce) { .orbit-launch, .orbit-reset { transition: none; } }
