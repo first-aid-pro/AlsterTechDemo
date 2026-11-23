@@ -4,6 +4,7 @@
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     let logoClicks = 0;
     let clickTimer;
+    let sleighTimer;
 
     function createWinterUi() {
         if (document.querySelector(".winter-layer")) {
@@ -15,9 +16,10 @@
         layer.setAttribute("aria-label", "Winterdekoration");
         layer.innerHTML = `
             <div class="snowfall" aria-hidden="true">
-                <div class="snow-lane snow-lane-left"></div>
-                <div class="snow-lane snow-lane-right"></div>
+                <div class="snow-field"></div>
             </div>
+            <div class="snow-ground" aria-hidden="true"></div>
+            <div class="winter-flyby" aria-hidden="true"></div>
             <button class="snowman" type="button" aria-label="Schneemann anklicken">
                 <span class="snowman-hat"></span>
                 <span class="snowman-face">• •</span>
@@ -29,18 +31,18 @@
         `;
         document.body.append(layer);
 
-        layer.querySelectorAll(".snow-lane").forEach(lane => {
-            const flakes = reducedMotion ? 10 : 30;
-            for (let index = 0; index < flakes; index += 1) {
-                const flake = document.createElement("i");
-                flake.textContent = Math.random() > 0.7 ? "✦" : "●";
-                flake.style.left = `${Math.random() * 100}%`;
-                flake.style.animationDelay = `${Math.random() * -10}s`;
-                flake.style.animationDuration = `${5 + Math.random() * 6}s`;
-                flake.style.fontSize = `${7 + Math.random() * 13}px`;
-                lane.append(flake);
-            }
-        });
+        const snowField = layer.querySelector(".snow-field");
+        const flakes = reducedMotion ? 36 : 110;
+        for (let index = 0; index < flakes; index += 1) {
+            const flake = document.createElement("i");
+            flake.textContent = Math.random() > 0.84 ? "✦" : "●";
+            flake.style.left = `${Math.random() * 100}%`;
+            flake.style.animationDelay = `${Math.random() * -12}s`;
+            flake.style.animationDuration = `${6 + Math.random() * 9}s`;
+            flake.style.fontSize = `${5 + Math.random() * 10}px`;
+            flake.style.opacity = `${0.3 + Math.random() * 0.45}`;
+            snowField.append(flake);
+        }
 
         layer.querySelector(".snowman").addEventListener("click", () => {
             const messages = ["Frohe Winterzeit!", "Du hast den Schneemann gefunden!", "Schnee + Mathe = AlsterTech-Magie!"];
@@ -54,8 +56,42 @@
 
         layer.querySelector(".winter-toggle").addEventListener("click", () => {
             localStorage.removeItem(storageKey);
+            window.clearTimeout(sleighTimer);
             layer.remove();
         });
+
+        if (!reducedMotion) {
+            scheduleSleigh(layer);
+        }
+    }
+
+    function scheduleSleigh(layer) {
+        sleighTimer = window.setTimeout(() => {
+            if (!layer.isConnected) {
+                return;
+            }
+
+            const flyby = layer.querySelector(".winter-flyby");
+            const visitor = Math.random() > 0.5 ? "🎅" : "🧝";
+            flyby.innerHTML = `
+                <span class="flyby-sparkles">✦　·　✧</span>
+                <span class="flyby-reindeer">🦌　🦌</span>
+                <span class="flyby-sleigh">🛷<b>${visitor}</b></span>
+                <span class="flyby-sparkles">✧　·　✦</span>
+            `;
+            flyby.classList.remove("is-flying");
+            flyby.classList.toggle("is-santa-flying-left", visitor === "🎅");
+            flyby.style.top = `${24 + Math.random() * 105}px`;
+            flyby.style.setProperty("--flyby-duration", `${8 + Math.random() * 4}s`);
+            void flyby.offsetWidth;
+            flyby.classList.add("is-flying");
+            flyby.addEventListener("animationend", () => {
+                flyby.classList.remove("is-flying");
+                flyby.replaceChildren();
+            }, { once: true });
+
+            scheduleSleigh(layer);
+        }, 14000 + Math.random() * 16000);
     }
 
     function openMathChallenge() {
@@ -130,7 +166,7 @@
                     <span class="scale-orbit scale-orbit-two"></span>
                 </div>
                 <div class="scale-ruler"><span class="scale-step is-current">Teilchen</span><span class="scale-step">Atom</span><span class="scale-step">Mensch</span><span class="scale-step">Erde</span><span class="scale-step">Universum</span></div>
-                <button class="scale-skip" type="button">Reise überspringen</button>
+                <button class="scale-skip" type="button">Weiter zum Winter</button>
             </div>
         `;
 
@@ -138,6 +174,9 @@
         const title = card.querySelector(".scale-title");
         const caption = card.querySelector(".scale-caption");
         const steps = [...card.querySelectorAll(".scale-step")];
+        const skipButton = card.querySelector(".scale-skip");
+        let finished = false;
+        let timer;
         const stages = [
             { name: "particle", title: "Ein Elektron: kaum vorstellbar klein.", caption: "Die Kanone schickt das Teilchen auf seine Reise." },
             { name: "atom", title: "Vom Teilchen zum Atom.", caption: "Aus winzigen Bausteinen entsteht Materie." },
@@ -146,7 +185,42 @@
             { name: "universe", title: "Bis zu den Grenzen des Universums.", caption: "Vom Kleinsten zum Größten – ganz schön beeindruckend." }
         ];
         let stageIndex = 0;
+        const finishJourney = () => {
+            if (finished) {
+                return;
+            }
+            finished = true;
+            window.clearTimeout(timer);
+            scene.dataset.stage = "snowflake";
+            steps.forEach(step => step.classList.remove("is-current"));
+            card.querySelector(".scale-ruler").hidden = true;
+            card.classList.add("winter-finale-card");
+            title.textContent = "Und jetzt reicht es mit Physik …";
+            caption.textContent = "… frohen kommenden Winter!";
+            const snowman = document.createElement("div");
+            snowman.className = "finale-snowman";
+            snowman.setAttribute("aria-hidden", "true");
+            snowman.innerHTML = `
+                <span class="finale-flake">❄</span>
+                <span class="finale-snowball finale-snowball-bottom"></span>
+                <span class="finale-snowball finale-snowball-top"></span>
+                <span class="finale-snowman-hat"></span>
+                <span class="finale-snowman-face">• •</span>
+                <span class="finale-snowman-scarf"></span>
+                <span class="finale-snowman-buttons">•<br>•</span>
+                <span class="finale-sled"><i></i><i></i><b></b></span>
+            `;
+            scene.append(snowman);
+            window.requestAnimationFrame(() => snowman.classList.add("is-forming"));
+            timer = window.setTimeout(() => {
+                snowman.classList.add("is-sliding");
+                timer = window.setTimeout(activateWinter, reducedMotion ? 400 : 1700);
+            }, reducedMotion ? 500 : 3000);
+        };
         const showStage = () => {
+            if (finished) {
+                return;
+            }
             const stage = stages[stageIndex];
             scene.dataset.stage = stage.name;
             title.textContent = stage.title;
@@ -154,14 +228,14 @@
             steps.forEach((step, index) => step.classList.toggle("is-current", index === stageIndex));
             stageIndex += 1;
             if (stageIndex < stages.length) {
-                window.setTimeout(showStage, reducedMotion ? 850 : 1450);
+                timer = window.setTimeout(showStage, reducedMotion ? 850 : 1450);
             } else {
-                window.setTimeout(activateWinter, reducedMotion ? 850 : 1750);
+                timer = window.setTimeout(finishJourney, reducedMotion ? 850 : 1750);
             }
         };
 
-        card.querySelector(".scale-skip").addEventListener("click", activateWinter);
-        window.setTimeout(showStage, reducedMotion ? 400 : 800);
+        skipButton.addEventListener("click", finishJourney);
+        timer = window.setTimeout(showStage, reducedMotion ? 400 : 800);
     }
 
     if (logo) {

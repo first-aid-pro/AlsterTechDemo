@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Angebote | AlsterTech</title>
+    <title>Produktinformationen | AlsterTech</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="/img/favicon.ico">
 </head>
@@ -13,23 +13,61 @@
     <a href="index.html" id="home" class="logo" aria-label="AlsterTech Startseite"><img src="img/AlsterTech.jpeg" alt=""><span>AlsterTech</span></a>
     <ul class="nav-menu">
         <li class="nav-item"><a href="aboutUs.html">Über uns</a></li>
-        <li class="nav-item"><a href="shop.html">Angebote</a></li>
+        <li class="nav-item"><a href="shop.html">Shop</a></li>
         <li class="nav-item"><a href="wissenToGo.html">Wissen</a></li>
         <li class="nav-item"><a href="physikspiel.html">Spiel</a></li>
         <li class="nav-item"><a href="contact.html">Kontakt</a></li>
     </ul>
 </nav>
 
-<main class="container site-main shop-page">
+<main class="container site-main shop-page product-details-page">
     <header class="site-page-header">
-        <p class="home-eyebrow"><span></span> Unser Angebot</p>
-        <h1>Shop im Aufbau</h1>
-        <p>Unsere Produktseiten sind gerade in Arbeit.</p>
+        <p class="home-eyebrow"><span></span> Mehr entdecken</p>
+        <h1>Produktinformationen</h1>
+        <p>Erfahre, was du mit unseren Angeboten entdecken und ausprobieren kannst.</p>
     </header>
-    <div class="shop-notice" role="status">
-        <p>Produktinformationen werden hier zeitnah veröffentlicht.</p>
-    </div>
-    <a class="home-button home-button-primary" href="shop.html">Zur Shopübersicht <span aria-hidden="true">↗</span></a>
+
+    <section class="product-detail-list" aria-label="Informationen zu unseren Produkten">
+        <article class="product-detail" id="spektrometer">
+            <div class="product-detail-image">
+                <img src="img/spektrometer.png" alt="Spektrometer von AlsterTech">
+            </div>
+            <div class="product-detail-info">
+                <span class="product-category">Physik · Optik</span>
+                <h2>Spektrometer</h2>
+                <p>Mit einem Spektrometer kannst du Licht in seine Spektralfarben aufteilen. So werden Unterschiede zwischen Lichtquellen sichtbar und lassen sich miteinander vergleichen.</p>
+                <h3>Was kannst du damit entdecken?</h3>
+                <ul>
+                    <li>Wie weißes Licht in verschiedene Farben zerlegt wird.</li>
+                    <li>Dass unterschiedliche Lichtquellen unterschiedliche Spektren zeigen können.</li>
+                    <li>Wie sich Beobachtungen aus Optik und Physik praktisch untersuchen lassen.</li>
+                </ul>
+                <p>Das Spektrometer eignet sich zum Ausprobieren und für anschauliche Experimente rund um Licht und Farbe.</p>
+                <a class="home-button home-button-primary" href="mailto:kontakt@alstertech.de?subject=Bestellanfrage%3A%20Spektrometer&amp;body=Hallo%20AlsterTech%2C%0D%0A%0D%0Aich%20interessiere%20mich%20f%C3%BCr%20das%20Spektrometer.%20Bitte%20schickt%20mir%20Informationen%20zu%20Preis%20und%20Bestellung.%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe">Spektrometer anfragen <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+
+        <article class="product-detail" id="dino">
+            <div class="product-detail-image">
+                <img src="img/dino.png" alt="3D-Dinosauriermodell von AlsterTech">
+            </div>
+            <div class="product-detail-info">
+                <span class="product-category">3D-Modell · Mathematik</span>
+                <h2>Dino-Modell</h2>
+                <p>Das 3D-Dinosauriermodell macht das Thema Volumen anschaulich. Es bietet einen konkreten Gegenstand, an dem sich räumliche Formen und mathematische Überlegungen erkunden lassen.</p>
+                <h3>Was kannst du damit entdecken?</h3>
+                <ul>
+                    <li>Wie ein räumliches Modell in Teilformen betrachtet werden kann.</li>
+                    <li>Wie man Schätzungen und Berechnungen zum Volumen entwickelt.</li>
+                    <li>Wie Mathematik durch ein greifbares 3D-Modell verständlicher wird.</li>
+                </ul>
+                <p>Eine praktische Ergänzung für den Mathematikunterricht und zum selbstständigen Entdecken.</p>
+                <a class="home-button home-button-primary" href="mailto:kontakt@alstertech.de?subject=Bestellanfrage%3A%20Dino-Modell&amp;body=Hallo%20AlsterTech%2C%0D%0A%0D%0Aich%20interessiere%20mich%20f%C3%BCr%20das%20Dino-Modell.%20Bitte%20schickt%20mir%20Informationen%20zu%20Preis%20und%20Bestellung.%0D%0A%0D%0AViele%20Gr%C3%BC%C3%9Fe">Dino-Modell anfragen <span aria-hidden="true">↗</span></a>
+            </div>
+        </article>
+    </section>
+
+    <p class="product-details-back"><a href="shop.html">← Zurück zu unseren Angeboten</a></p>
 </main>
 
 <footer class="footer home-footer">

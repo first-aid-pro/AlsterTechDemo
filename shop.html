@@ -37,7 +37,7 @@
             </ul>
         </li>
         <li class="nav-item">
-            <a href="shop.html">Shop</a>
+            <a href="shop.html" aria-current="page">Shop</a>
         </li>
         <li class="nav-item"><a href="wissenToGo.html">Wissen</a></li>
         <li class="nav-item"><a href="physikspiel.html">Spiel</a></li>
@@ -59,12 +59,35 @@
         <p>Technik zum Anfassen und Ideen für den Unterricht.</p>
     </header>
 
-    <div class="shop-notice">
-        <p>
-            In Arbeit: Unsere Produkte werden hier zeitnah angezeigt.
-        </p>
+    <div class="shop-notice" role="note">
+        <p>Wähle zuerst „Mehr zum Produkt“, um weitere Informationen zu erhalten. Auf der Produktseite kannst du anschließend eine Anfrage per E-Mail senden.</p>
     </div>
-    
+
+    <section class="shop-grid" aria-label="Verfügbare Angebote">
+        <article class="product-card">
+            <a class="product-card-image-link" href="product.html#spektrometer" aria-label="Mehr Informationen zum Spektrometer">
+                <img src="img/spektrometer.png" alt="Spektrometer von AlsterTech" loading="lazy">
+            </a>
+            <div class="product-card-content">
+                <span class="product-category">Physik · Optik</span>
+                <h2><a class="product-card-title-link" href="product.html#spektrometer">Spektrometer</a></h2>
+                <p>Mach Licht und seine Spektren sichtbar und entdecke, woraus verschiedene Lichtquellen bestehen.</p>
+                <a class="product-card-details" href="product.html#spektrometer">Mehr zum Produkt <span aria-hidden="true">→</span></a>
+            </div>
+        </article>
+
+        <article class="product-card">
+            <a class="product-card-image-link" href="product.html#dino" aria-label="Mehr Informationen zum Dino-Modell">
+                <img src="img/dino.png" alt="3D-Dinosauriermodell von AlsterTech" loading="lazy">
+            </a>
+            <div class="product-card-content">
+                <span class="product-category">3D-Modell · Mathematik</span>
+                <h2><a class="product-card-title-link" href="product.html#dino">Dino-Modell</a></h2>
+                <p>Ein anschauliches 3D-Modell zum Entdecken und Berechnen von Volumen.</p>
+                <a class="product-card-details" href="product.html#dino">Mehr zum Produkt <span aria-hidden="true">→</span></a>
+            </div>
+        </article>
+    </section>
 </main>
 
 <footer class="footer home-footer">
