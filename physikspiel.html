@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Orbit-Labor | AlsterTech</title>
+    <title>Ausprobieren: Kopfhörer-Labor | AlsterTech</title>
     <link rel="stylesheet" href="style.css">
     <link rel="icon" href="/img/favicon.ico">
 </head>
@@ -22,7 +22,7 @@
             </li>
             <li class="nav-item"><a href="shop.html">Shop</a></li>
             <li class="nav-item"><a href="wissenToGo.html">Wissen</a></li>
-            <li class="nav-item"><a href="physikspiel.html" aria-current="page">Spiel</a></li>
+            <li class="nav-item"><a href="physikspiel.html" aria-current="page">Ausprobieren</a></li>
             <li class="nav-item">
                 <a href="contact.html">Kontakt</a>
                 <ul class="dropdown">
@@ -33,144 +33,100 @@
         </ul>
     </nav>
 
-    <main class="site-main orbit-page">
-        <header class="orbit-heading">
+    <main class="site-main repair-page">
+        <header class="repair-heading">
             <div>
                 <p class="home-eyebrow"><span></span> AlsterTech Physik-Labor</p>
-                <h1>Schaffst du es<br><em>in den Orbit?</em></h1>
-                <p>Gib deiner Sonde den richtigen Schubs. Mit der passenden Geschwindigkeit und Richtung bleibt sie auf Kurs – mit zu wenig Tempo stürzt sie ab, mit zu viel entkommt sie ins All.</p>
+                <h1>Einmal runtergefallen.<br><em>Jetzt reparieren.</em></h1>
+                <p>Der Kopfhörer ist auseinandergefallen. Setze Magnet, Membran, Kupferspule und Ohrpolster wieder an ihren Platz.</p>
             </div>
-            <div class="orbit-heading-stamp" aria-hidden="true">
-                <span>MISSION</span>
-                <strong>01</strong>
-                <span>ORBIT</span>
-            </div>
+            <div class="repair-heading-stamp" aria-hidden="true"><span>PHYSIK</span><strong>01</strong><span>MONTAGE</span></div>
         </header>
 
-        <section class="orbit-game" aria-labelledby="orbit-game-title">
-            <div class="orbit-game-top">
+        <section class="repair-workbench" aria-labelledby="repair-title">
+            <div class="repair-topline">
                 <div>
-                    <span class="orbit-label">MISSION CONTROL</span>
-                    <h2 id="orbit-game-title">Umlaufbahn-Labor</h2>
+                    <span class="repair-label">REPARATURBANK</span>
+                    <h2 id="repair-title">Baue den Kopfhörer zusammen</h2>
                 </div>
-                <div class="orbit-status" id="orbit-status" role="status" aria-live="polite">
-                    <span class="orbit-status-dot"></span>
-                    <span id="orbit-status-text">Bereit zum Start</span>
-                </div>
+                <div id="repair-status" class="repair-status" role="status" aria-live="polite">Noch nicht repariert</div>
             </div>
 
-            <div class="orbit-canvas-wrap">
-                <canvas id="orbit-canvas" aria-label="Simulation einer Sonde, die um einen Planeten fliegt">Dein Browser unterstützt die Canvas-Simulation nicht.</canvas>
-                <div class="orbit-hud orbit-hud-left">
-                    <span>FLUGZEIT</span>
-                    <strong id="orbit-time">00:00</strong>
+            <div class="repair-layout">
+                <figure class="driver-figure">
+                    <figcaption><span>BAUTEILE IM KOPFHÖRER</span><span>Schnittansicht · schematisch</span></figcaption>
+                    <svg class="driver-diagram" viewBox="0 0 720 380" role="img" aria-labelledby="driver-title driver-description">
+                        <title id="driver-title">Schnitt durch einen Kopfhörer-Lautsprecher</title>
+                        <desc id="driver-description">Die Membran ist mit der Kupferspule verbunden. Die Spule sitzt im schmalen Luftspalt zwischen Nord- und Südpol des Dauermagneten.</desc>
+                        <defs>
+                            <linearGradient id="driver-shell" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f8faf7"/><stop offset="1" stop-color="#e4ece7"/></linearGradient>
+                        </defs>
+                        <rect x="14" y="14" width="692" height="352" rx="14" fill="#f3f6f2"/>
+                        <text x="54" y="48" class="diagram-kicker">OHRSEITE</text>
+                        <text x="548" y="48" class="diagram-kicker">GEHÄUSE</text>
+                        <path d="M155 83 Q136 190 155 297 L578 297 Q598 190 578 83 Z" fill="url(#driver-shell)" stroke="#52696a" stroke-width="8"/>
+                        <g class="driver-part ear-cushion" data-assembled="false">
+                            <path d="M157 115 Q139 190 157 265" fill="none" stroke="#53696a" stroke-width="17" stroke-linecap="round"/>
+                            <text x="132" y="326" class="diagram-label">OHRPOLSTER</text>
+                            <path d="M143 310 L155 278" stroke="#70817d" stroke-width="1.5"/>
+                        </g>
+                        <path d="M189 92 Q176 190 189 288" fill="none" stroke="#c1ccc5" stroke-width="3" stroke-dasharray="5 7"/>
+                        <line x1="202" y1="190" x2="567" y2="190" stroke="#afbbb5" stroke-width="1" stroke-dasharray="4 7"/>
+
+                        <g class="driver-part diaphragm-assembly" data-assembled="false">
+                            <path d="M245 108 Q267 151 349 176 L373 181 M245 272 Q267 229 349 204 L373 199" fill="none" stroke="#087f82" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M245 108 Q229 190 245 272" fill="none" stroke="#39aaa0" stroke-width="8" stroke-linecap="round"/>
+                            <circle cx="245" cy="108" r="5" fill="#087f82"/><circle cx="245" cy="272" r="5" fill="#087f82"/>
+                            <text x="215" y="326" class="diagram-label">MEMBRAN</text>
+                            <path d="M255 310 L255 280" stroke="#70817d" stroke-width="1.5"/>
+                        </g>
+
+                        <g class="driver-part voice-coil" data-assembled="false">
+                            <rect x="377" y="174" width="45" height="32" rx="3" fill="#efb15f" stroke="#a8642a" stroke-width="2"/>
+                            <path d="M380 178 v24 m8 -24 v24 m8 -24 v24 m8 -24 v24 m8 -24 v24" stroke="#a8642a" stroke-width="3"/>
+                            <text x="345" y="326" class="diagram-label">KUPFERSPULE</text>
+                            <path d="M397 310 L397 211" stroke="#70817d" stroke-width="1.5"/>
+                        </g>
+
+                        <g class="driver-part permanent-magnet" data-assembled="false">
+                            <rect x="450" y="116" width="91" height="148" rx="8" fill="#334c52"/>
+                            <path d="M450 139 H382 Q373 139 373 148 V162 H454 Z" fill="#ce5a4b"/>
+                            <path d="M450 241 H382 Q373 241 373 232 V218 H454 Z" fill="#4a76a2"/>
+                            <path d="M450 163 H424 V217 H450" fill="#9ba9a6" stroke="#697976" stroke-width="2"/>
+                            <text x="489" y="132" class="pole-label">N</text>
+                            <text x="489" y="254" class="pole-label">S</text>
+                            <text x="447" y="326" class="diagram-label">DAUERMAGNET</text>
+                            <path d="M494 310 L494 269" stroke="#70817d" stroke-width="1.5"/>
+                        </g>
+
+                        <path d="M412 163 V181 M412 217 V235" stroke="#ed6b43" stroke-width="2" stroke-dasharray="4 4"/>
+                        <text x="426" y="192" class="gap-label">LUFTSPALT</text>
+                        <path d="M195 340 H560" stroke="#c8d3cd" stroke-width="1"/>
+                        <text x="197" y="355" class="diagram-note">Die Spule sitzt im Luftspalt und ist an der Membran befestigt.</text>
+                    </svg>
+                    <div class="driver-legend"><span><i class="legend-copper"></i> Kupferspule</span><span><i class="legend-magnet"></i> Magnetpole N / S</span><span><i class="legend-motion"></i> Ohrpolster</span></div>
+                </figure>
+
+                <div class="repair-steps">
+                    <h3>Setze die Bauteile ein</h3>
+                    <p class="repair-instruction">Setze die Bauteile in dieser Reihenfolge in das Gehäuse ein.</p>
+                    <div class="part-list">
+                        <button class="part-button" type="button" data-part="magnet">
+                            <span class="part-number">01</span><span><strong>Dauermagnet einsetzen</strong><small>Seine Pole erzeugen ein festes Magnetfeld im Luftspalt.</small></span><span class="part-check" aria-hidden="true">+</span>
+                        </button>
+                        <button class="part-button" type="button" data-part="diaphragm" disabled>
+                            <span class="part-number">02</span><span><strong>Membran mit Spule einsetzen</strong><small>Die feine Kupferspule ist an der Membran befestigt und sitzt im Luftspalt.</small></span><span class="part-check" aria-hidden="true">+</span>
+                        </button>
+                        <button class="part-button" type="button" data-part="cushion" disabled>
+                            <span class="part-number">03</span><span><strong>Ohrpolster aufsetzen</strong><small>Das Polster kommt außen auf die Ohrseite des Gehäuses.</small></span><span class="part-check" aria-hidden="true">+</span>
+                        </button>
+                    </div>
+
+                    <p class="repair-feedback" id="repair-feedback" aria-live="polite">Setze zuerst den Dauermagneten ein.</p>
                 </div>
-                <div class="orbit-hud orbit-hud-right">
-                    <span>BAHN</span>
-                    <strong id="orbit-laps">0%</strong>
-                </div>
-                <div class="orbit-canvas-caption"><span></span> Gravitation aktiv <b>·</b> keine Atmosphäre</div>
             </div>
-
-            <div class="orbit-controls">
-                <div class="orbit-control">
-                    <div class="orbit-control-heading">
-                        <label for="orbit-speed">Startgeschwindigkeit</label>
-                        <output id="orbit-speed-value" for="orbit-speed">4,05</output>
-                    </div>
-                    <input id="orbit-speed" type="range" min="2.5" max="6.5" step="0.05" value="4.05">
-                    <div class="orbit-scale"><span>Zu langsam</span><span>Kreisbahn</span><span>Flucht</span></div>
-                </div>
-                <div class="orbit-control">
-                    <div class="orbit-control-heading">
-                        <label for="orbit-angle">Abschusswinkel</label>
-                        <output id="orbit-angle-value" for="orbit-angle">0°</output>
-                    </div>
-                    <input id="orbit-angle" type="range" min="-35" max="35" step="1" value="0">
-                    <div class="orbit-scale"><span>Nach oben</span><span>Tangential</span><span>Nach unten</span></div>
-                </div>
-                <div class="orbit-actions">
-                    <button class="orbit-launch" id="orbit-launch" type="button"><span aria-hidden="true">▶</span> Sonde starten</button>
-                    <button class="orbit-reset" id="orbit-reset" type="button">Zurücksetzen</button>
-                </div>
-            </div>
-            <p class="orbit-tip"><strong>Dein Auftrag:</strong> Halte die Sonde eine ganze Runde im Orbit. Tipp: Starte mit etwa <b>4,05</b> und einem Winkel von <b>0°</b>.</p>
         </section>
 
-        <section class="orbit-explainer" aria-label="So funktioniert das Spiel">
-            <article><span>01</span><h3>Stell den Kurs ein</h3><p>Verändere Geschwindigkeit und Winkel, bevor du startest. Die gestrichelte Linie zeigt eine mögliche Flugbahn.</p></article>
-            <article><span>02</span><h3>Finde das Gleichgewicht</h3><p>Die Gravitation zieht die Sonde zum Planeten. Genug Seitwärtsgeschwindigkeit hält sie im freien Fall um den Planeten.</p></article>
-            <article><span>03</span><h3>Schaff eine Runde</h3><p>Zu langsam? Die Sonde stürzt ab. Zu schnell? Sie fliegt davon. Eine stabile Umlaufbahn bringt den Missions-Erfolg.</p></article>
-        </section>
-
-        <section class="lunar-mission" aria-labelledby="lunar-title">
-            <header class="lunar-heading">
-                <div>
-                    <p class="home-eyebrow"><span></span> MISSION 02 · LUNAR TRANSFER</p>
-                    <h2 id="lunar-title">Kurs: Mondorbit</h2>
-                    <p>Starte von der Erde, erreiche den Mond und bring die Rakete in eine stabile Umlaufbahn.</p>
-                </div>
-                <span class="lunar-badge" aria-hidden="true">02<br>MOON</span>
-            </header>
-
-            <section class="orbit-game lunar-game" aria-label="Mondmission">
-                <div class="orbit-game-top">
-                    <div>
-                        <span class="orbit-label">FLUGLEITUNG</span>
-                        <h3>Transferfenster</h3>
-                    </div>
-                    <div class="orbit-status" id="lunar-status" role="status" aria-live="polite">
-                        <span class="orbit-status-dot"></span>
-                        <span id="lunar-status-text">Rakete bereit</span>
-                    </div>
-                </div>
-
-                <div class="orbit-canvas-wrap lunar-canvas-wrap">
-                    <canvas id="lunar-canvas" aria-label="Raketenflug von der Erde zum Mond und in dessen Umlaufbahn">Dein Browser unterstützt die Canvas-Simulation nicht.</canvas>
-                    <div class="orbit-hud orbit-hud-left">
-                        <span>FLUGZEIT</span>
-                        <strong id="lunar-time">00:00</strong>
-                    </div>
-                    <div class="orbit-hud orbit-hud-right">
-                        <span>MONDORBIT</span>
-                        <strong id="lunar-orbit">0%</strong>
-                    </div>
-                    <div class="orbit-canvas-caption"><span></span> Erde · Mond · Gravitation</div>
-                </div>
-
-                <div class="orbit-controls lunar-controls">
-                    <div class="orbit-control">
-                        <div class="orbit-control-heading">
-                            <label for="lunar-speed">Startimpuls</label>
-                            <output id="lunar-speed-value" for="lunar-speed">73,0</output>
-                        </div>
-                        <input id="lunar-speed" type="range" min="55" max="95" step="0.5" value="73">
-                        <div class="orbit-scale"><span>Impuls</span><span>Geschwindigkeit</span></div>
-                    </div>
-                    <div class="orbit-control">
-                        <div class="orbit-control-heading">
-                            <label for="lunar-angle">Kurswinkel</label>
-                            <output id="lunar-angle-value" for="lunar-angle">0°</output>
-                        </div>
-                        <input id="lunar-angle" type="range" min="-16" max="16" step="0.5" value="0">
-                        <div class="orbit-scale"><span>−</span><span>+</span></div>
-                    </div>
-                    <div class="orbit-control">
-                        <div class="orbit-control-heading">
-                            <label for="lunar-brake">Bremsimpuls</label>
-                            <output id="lunar-brake-value" for="lunar-brake">10,0</output>
-                        </div>
-                        <input id="lunar-brake" type="range" min="0" max="80" step="0.5" value="10">
-                        <div class="orbit-scale"><span>0</span><span>80</span></div>
-                    </div>
-                    <div class="orbit-actions">
-                        <button class="orbit-launch" id="lunar-launch" type="button"><span aria-hidden="true">▶</span> Rakete starten</button>
-                        <button class="orbit-reset" id="lunar-reset" type="button">Zurücksetzen</button>
-                    </div>
-                </div>
-                <p class="orbit-tip lunar-objective"><strong>Missionsziel:</strong> Erreiche den Mond und bleib eine vollständige Runde in seiner Umlaufbahn.</p>
-            </section>
-        </section>
     </main>
 
     <footer class="footer home-footer">
@@ -179,8 +135,7 @@
         <a href="contact.html#impressum">Impressum</a>
     </footer>
 
-    <script src="js/orbit-game.js"></script>
-    <script src="js/lunar-game.js"></script>
+    <script src="js/headphone-lab.js"></script>
     <script src="js/winter-easter-egg.js"></script>
 </body>
 </html>

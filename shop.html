@@ -40,7 +40,7 @@
             <a href="shop.html" aria-current="page">Shop</a>
         </li>
         <li class="nav-item"><a href="wissenToGo.html">Wissen</a></li>
-        <li class="nav-item"><a href="physikspiel.html">Spiel</a></li>
+        <li class="nav-item"><a href="physikspiel.html">Ausprobieren</a></li>
  
         <li class="nav-item">
             <a href="contact.html">Kontakt</a>
@@ -60,10 +60,10 @@
     </header>
 
     <div class="shop-notice" role="note">
-        <p>Wähle zuerst „Mehr zum Produkt“, um weitere Informationen zu erhalten. Auf der Produktseite kannst du anschließend eine Anfrage per E-Mail senden.</p>
+        <p>Wähle ein Angebot aus, um mehr darüber zu erfahren. Bei den regulären Produkten findest du außerdem Produkt-PDFs.</p>
     </div>
 
-    <section class="shop-grid" aria-label="Verfügbare Angebote">
+    <section class="shop-grid" aria-label="Unsere Angebote">
         <article class="product-card">
             <a class="product-card-image-link" href="product.html#spektrometer" aria-label="Mehr Informationen zum Spektrometer">
                 <img src="img/spektrometer.png" alt="Spektrometer von AlsterTech" loading="lazy">
@@ -87,6 +87,76 @@
                 <a class="product-card-details" href="product.html#dino">Mehr zum Produkt <span aria-hidden="true">→</span></a>
             </div>
         </article>
+
+        <article class="product-card">
+            <a class="product-card-image-link" href="product.html#kopfhoerer" aria-label="Mehr Informationen zu den Kopfhörern zum Selberbauen">
+                <img src="img/headphone.svg" alt="Illustration eines Kopfhörers zum Selberbauen" loading="lazy">
+            </a>
+            <div class="product-card-content">
+                <span class="product-category">Physik · Akustik</span>
+                <h2><a class="product-card-title-link" href="product.html#kopfhoerer">Kopfhörer zum Selberbauen</a></h2>
+                <p>Setze die Bauteile zusammen und entdecke, wie Magnet, Spule und Membran Töne erzeugen.</p>
+                <p class="product-price">Preis: 4,00 €</p>
+                <a class="product-card-details" href="product.html#kopfhoerer">Mehr zum Produkt <span aria-hidden="true">→</span></a>
+            </div>
+        </article>
+    </section>
+
+    <hr class="shop-section-divider">
+
+    <section class="school-offers" aria-labelledby="school-offers-heading">
+        <header class="school-offers-heading">
+            <p class="home-eyebrow"><span></span> Für die Schulgemeinschaft</p>
+            <h2 id="school-offers-heading">Schulinternes Angebot:</h2>
+            <p>Entdecke hier weitere Informationen zu unseren schulinternen Angeboten.</p>
+        </header>
+
+        <div class="shop-grid school-offers-grid" aria-label="Schulinterne Angebote">
+            <article class="product-card school-offer-card">
+                <div class="school-offer-visual school-offer-cards" aria-hidden="true">
+                    <span>SAMMEL<br>KARTE</span>
+                </div>
+                <div class="product-card-content">
+                    <span class="product-category">Schulintern</span>
+                    <h3>Sammelkarten</h3>
+                    <p>Sammelkarten für schulinterne Aktionen und eigene Ideen.</p>
+                    <p class="product-price">Preis: 2,50 €</p>
+                    <a class="product-card-details" href="product.html#sammelkarten">Mehr zu den Sammelkarten <span aria-hidden="true">→</span></a>
+                </div>
+            </article>
+
+            <article class="product-card school-offer-card">
+                <div class="school-offer-visual school-offer-print" aria-hidden="true">
+                    <svg viewBox="0 0 120 120" focusable="false">
+                        <path d="M60 10 101 33v49L60 105 19 82V33Z" fill="#e8f0eb" stroke="#087f82" stroke-width="4" stroke-linejoin="round"/>
+                        <path d="m19 33 41 24 41-24M60 57v48M39 22l41 24M81 22 39 46" fill="none" stroke="#087f82" stroke-width="4" stroke-linejoin="round"/>
+                        <path d="m60 57 41-24v49L60 105Z" fill="#f2a66f" fill-opacity=".72"/>
+                    </svg>
+                </div>
+                <div class="product-card-content">
+                    <span class="product-category">Schulintern</span>
+                    <h3>Individueller 3D-Druck</h3>
+                    <p>Individuelle 3D-Drucke für eigene Ideen und Modelle.</p>
+                    <a class="product-card-details" href="product.html#individueller-3d-druck">Mehr zum 3D-Druck <span aria-hidden="true">→</span></a>
+                </div>
+            </article>
+
+            <article class="product-card school-offer-card">
+                <div class="school-offer-visual school-offer-booklet" aria-hidden="true">
+                    <svg viewBox="0 0 120 120" focusable="false">
+                        <path d="M23 25h34c9 0 15 5 15 13v63c0-8-6-13-15-13H23z" fill="#fff" stroke="#087f82" stroke-width="4" stroke-linejoin="round"/>
+                        <path d="M97 25H72v76c0-8 6-13 15-13h10z" fill="#f2a66f" stroke="#087f82" stroke-width="4" stroke-linejoin="round"/>
+                        <path d="M31 39h18M31 50h18M31 61h18M81 39h8M81 50h8" stroke="#9aaba5" stroke-width="3" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <div class="product-card-content">
+                    <span class="product-category">Schulintern</span>
+                    <h3>Sammelheft</h3>
+                    <p class="availability-status" role="status">Noch nicht verfügbar</p>
+                    <p>Ein Heft zum Sammeln und Aufbewahren der Sammelkarten.</p>
+                </div>
+            </article>
+        </div>
     </section>
 </main>
 

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" role="img" aria-labelledby="title description">
+  <title id="title">Kopfhörer zum Selberbauen</title>
+  <desc id="description">Türkiser Kopfhörer mit gepolsterten Ohrmuscheln.</desc>
+  <rect width="400" height="320" fill="#f1f5f1"/>
+  <path d="M92 174v-25a108 108 0 0 1 216 0v25" fill="none" stroke="#173c3d" stroke-width="24" stroke-linecap="round"/>
+  <path d="M92 159v67a29 29 0 0 0 29 29h15v-97h-15a29 29 0 0 0-29 29Zm216 0v67a29 29 0 0 1-29 29h-15v-97h15a29 29 0 0 1 29 29Z" fill="#087f82"/>
+  <path d="M121 178v37m187-37v37" stroke="#f2a66f" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="200" cy="145" r="13" fill="#f2a66f"/>
+</svg>
