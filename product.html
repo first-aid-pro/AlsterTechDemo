@@ -89,26 +89,126 @@
             </div>
         </article>
 
-        <article class="product-detail" id="sammelkarten">
-            <div class="product-detail-image">
-                <div class="school-offer-visual school-offer-cards" aria-hidden="true">
-                    <span>SAMMEL<br>KARTE</span>
+        <article class="product-detail collectible-detail" id="sammelkarten">
+            <div class="collectible-intro">
+                <figure class="collectible-preview">
+                    <div class="collectible-card-stack" aria-hidden="true">
+                        <div class="collectible-card-back collectible-card-back-one"></div>
+                        <div class="collectible-card-back collectible-card-back-two"></div>
+                        <div class="collectible-card-face">
+                            <div class="collectible-card-topline"><span>ALSTERTECH</span><span>BEISPIEL</span></div>
+                            <div class="collectible-card-emblem" aria-hidden="true">HF</div>
+                            <h3>Herr Fomin</h3>
+                            <p>Lehrkraft · MINT</p>
+                            <div class="collectible-card-stat"><span>Pünktlichkeit</span><strong>8</strong></div>
+                            <div class="collectible-card-level"><span>LEVEL</span><strong>04</strong></div>
+                        </div>
+                    </div>
+                    <figcaption>Beispielkarte · Werte nur zur Illustration</figcaption>
+                </figure>
+
+                <div class="product-detail-info collectible-intro-copy">
+                    <span class="product-category">Schulinternes Angebot · Kartenspiel</span>
+                    <h2>Sammelkarten</h2>
+                    <p class="availability-status" role="status">Noch nicht verfügbar</p>
+                    <p class="product-price">Preis: 2,50 €</p>
+                    <p>Stelle dein Deck zusammen, tritt in Kategorien gegeneinander an und setze deine Taktik im richtigen Moment ein. Hier findest du den Deckaufbau und den Ablauf einer Spielrunde.</p>
                 </div>
             </div>
-            <div class="product-detail-info">
-                <span class="product-category">Schulinternes Angebot</span>
-                <h2>Sammelkarten</h2>
-                <p class="availability-status" role="status">Noch nicht verfügbar</p>
-                <p class="product-price">Preis: 2,50 €</p>
-                <p>Sammelkarten können ein Thema oder eine schulinterne Aktion begleiten. Welche Motive und Informationen auf die Karten kommen, richtet sich nach der jeweiligen Idee.</p>
-                <h3>Was lässt sich planen?</h3>
-                <ul>
-                    <li>Das Thema oder den Anlass der Sammelkarten.</li>
-                    <li>Welche Motive und Informationen im Mittelpunkt stehen.</li>
-                    <li>Wie die Karten bei einer Aktion oder einem Projekt eingesetzt werden.</li>
-                </ul>
-                <p>Gestaltung und Umfang werden passend zum jeweiligen schulischen Vorhaben festgelegt.</p>
-            </div>
+
+            <section class="collectible-section collectible-deck" aria-labelledby="collectible-deck-heading">
+                <div class="collectible-section-heading">
+                    <div>
+                        <p class="collectible-kicker">01 / DEIN DECK</p>
+                        <h3 id="collectible-deck-heading">Zehn Karten. Sieben Lehrkräfte.</h3>
+                    </div>
+                    <p class="collectible-deck-total"><strong>10</strong><span>Karten pro Spieler</span></p>
+                </div>
+
+                <div class="collectible-deck-layout">
+                    <div class="collectible-teacher-deck">
+                        <h4>Lehrerkarten <span>7 Karten</span></h4>
+                        <ul class="collectible-category-list">
+                            <li><span class="collectible-category-count">01</span><span><strong>MINT</strong><small>Physik, Informatik, Mathe, Chemie, Bio</small></span></li>
+                            <li><span class="collectible-category-count">01</span><span><strong>Sprachen</strong><small>Deutsch, Englisch, Latein, Französisch, Spanisch</small></span></li>
+                            <li><span class="collectible-category-count">01</span><span><strong>GeWi</strong><small>Geo, Geschichte, Philo, Reli, WIPO</small></span></li>
+                            <li><span class="collectible-category-count">01</span><span><strong>WPK</strong><small>Alster forscht, Astrophysik, Kochen, Technik, textiles Werken, Spanisch, Nachhaltigkeit</small></span></li>
+                            <li><span class="collectible-category-count">01</span><span><strong>Ästhetisches Fach</strong><small>Kunst, Musik, DS</small></span></li>
+                            <li><span class="collectible-category-count">01</span><span><strong>Sport</strong><small>Eine Sport-Lehrkraft</small></span></li>
+                            <li><span class="collectible-category-count">01</span><span><strong>Mitarbeiter</strong><small>Eine Mitarbeiter-Karte</small></span></li>
+                        </ul>
+                    </div>
+                    <div class="collectible-extra-deck">
+                        <article class="collectible-deck-type">
+                            <span class="collectible-type-count">01</span>
+                            <div><h4>Raum-Karte</h4><p>Wirkt das ganze Spiel und beeinflusst die festgelegten Werte.</p></div>
+                        </article>
+                        <article class="collectible-deck-type">
+                            <span class="collectible-type-count">02</span>
+                            <div><h4>Taktik-Karten</h4><p>Zusätzliche Spielzüge: optional im Angriff und in der Verteidigung einsetzbar.</p></div>
+                        </article>
+                        <p class="collectible-deck-note">Jeder Spieler stellt sein eigenes Deck aus diesen Karten zusammen.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="collectible-section" aria-labelledby="collectible-values-heading">
+                <div class="collectible-section-heading">
+                    <div>
+                        <p class="collectible-kicker">02 / DIE KARTENWERTE</p>
+                        <h3 id="collectible-values-heading">Worauf kommt es an?</h3>
+                    </div>
+                    <p class="collectible-section-intro">Verglichen wird immer der Wert in der angesagten Kategorie.</p>
+                </div>
+                <div class="collectible-value-grid">
+                    <article class="collectible-value-card">
+                        <span class="collectible-value-index">A</span>
+                        <h4>Level</h4>
+                        <p>Das höchste Level entscheidet, wer das Spiel beginnt.</p>
+                    </article>
+                    <article class="collectible-value-card">
+                        <span class="collectible-value-index">B</span>
+                        <h4>Kategorie-Wert</h4>
+                        <p>Wähle eine Kategorie und vergleiche den passenden Kartenwert – zum Beispiel <strong>Pünktlichkeit</strong>.</p>
+                    </article>
+                    <article class="collectible-value-card">
+                        <span class="collectible-value-index">C</span>
+                        <h4>Raum-Effekt</h4>
+                        <p>Die Raum-Karte bleibt im Spiel und wirkt dauerhaft auf die festgelegten Werte.</p>
+                    </article>
+                    <article class="collectible-value-card">
+                        <span class="collectible-value-index">D</span>
+                        <h4>Taktik</h4>
+                        <p>Eine Taktik-Karte kann zusätzlich gespielt werden. Ihre Wirkung zählt beim Vergleich mit.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="collectible-section" aria-labelledby="collectible-round-heading">
+                <div class="collectible-section-heading">
+                    <div>
+                        <p class="collectible-kicker">03 / DER SPIELABLAUF</p>
+                        <h3 id="collectible-round-heading">So läuft eine Runde</h3>
+                    </div>
+                    <p class="collectible-section-intro">Ansagen, aufdecken, Punkte holen.</p>
+                </div>
+                <ol class="collectible-round-steps">
+                    <li><span class="collectible-step-number">01</span><div><h4>Angriff</h4><p>Der angreifende Spieler nennt eine Kategorie und wählt eine Karte, zum Beispiel: „Pünktlichkeit mit Herrn Fomin.“ Eine Taktik-Karte kann dazukommen.</p></div></li>
+                    <li><span class="collectible-step-number">02</span><div><h4>Verteidigung</h4><p>Der andere Spieler wählt eine Karte für dieselbe Kategorie. Auch die Verteidigung darf eine Taktik-Karte einsetzen.</p></div></li>
+                    <li><span class="collectible-step-number">03</span><div><h4>Aufdecken</h4><p>Beide decken ihre Karten und gewählten Taktik-Karten gleichzeitig auf.</p></div></li>
+                    <li><span class="collectible-step-number">04</span><div><h4>Wert vergleichen</h4><p>Der insgesamt höhere Wert gewinnt die Runde und erhält einen Punkt. Der Gewinner beginnt die nächste Runde.</p></div></li>
+                </ol>
+                <div class="collectible-outcomes">
+                    <article class="collectible-outcome collectible-tie">
+                        <span aria-hidden="true">=</span>
+                        <div><h4>Bei Gleichstand</h4><p>Es folgt eine weitere Runde. Das Startrecht bleibt gleich; der Gewinner dieser Runde erhält <strong>2 Punkte</strong>.</p></div>
+                    </article>
+                    <article class="collectible-outcome collectible-finish">
+                        <span aria-hidden="true">★</span>
+                        <div><h4>Spielende</h4><p>Wenn alle Lehrerkarten gespielt wurden, gewinnt der Spieler mit den meisten Punkten.</p></div>
+                    </article>
+                </div>
+            </section>
         </article>
 
         <article class="product-detail" id="individueller-3d-druck">
