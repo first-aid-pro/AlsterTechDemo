@@ -355,7 +355,7 @@ body {
 .home-hero h1 {
     margin: 0;
     color: var(--home-ink);
-    font-size: clamp(4rem, 8vw, 7.3rem);
+    font-size: clamp(4rem, 7vw, 6rem);
     font-weight: 800;
     line-height: .96;
     letter-spacing: 0;
